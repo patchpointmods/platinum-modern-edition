@@ -2,10 +2,10 @@
 
 <h1 align="center">Platinum: Modern Edition</h1>
 
-<p align="center">Platinum yang terasa lebih modern, starter legendaris dan grinding jauh berkurang. Masih beta ya.</p>
+<p align="center">Platinum yang terasa lebih modern, starter legendaris dan grinding jauh berkurang.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v1.0-beta-7C1D2E" alt="Release v1.0-beta">
+  <img src="https://img.shields.io/badge/release-v1.0-7C1D2E" alt="Release v1.0">
   <img src="https://img.shields.io/badge/platform-Nintendo DS-0E7C7B" alt="Platform">
   <img src="https://img.shields.io/badge/mod-gratis-0E0E10" alt="Mod gratis">
   <a href="https://trakteer.id/patchpoint"><img src="https://img.shields.io/badge/Trakteer-Traktir%20Kopi-red" alt="Traktir Kopi"></a>
@@ -31,7 +31,7 @@ Screenshot:
 > [!IMPORTANT]
 > **Yang perlu disiapkan**
 >
-> - 📌 Wajib ROM Platinum US punyamu sendiri. Masih beta.
+> - 📌 Wajib ROM Platinum US punyamu sendiri.
 > - 💾 Backup save dulu sebelum pasang.
 > - 🎮 Isinya file mod saja, siapkan file game sendiri ya.
 
