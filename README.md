@@ -31,7 +31,7 @@ Screenshot:
 > [!IMPORTANT]
 > **Yang perlu disiapkan**
 >
-> - 📌 Wajib ROM Platinum US punyamu sendiri. Masih beta, belum playtest sampai tamat.
+> - 📌 Wajib ROM Platinum US punyamu sendiri. Masih beta.
 > - 💾 Backup save dulu sebelum pasang.
 > - 🎮 Isinya file mod saja, siapkan file game sendiri ya.
 
