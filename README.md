@@ -28,11 +28,12 @@ Screenshot:
 <img src="https://patchpoint.pages.dev/assets/platinum-backgrounds.webp" width="24%" alt="Screenshot">
 </p>
 
-## Yang perlu disiapkan
-
-- Wajib ROM Platinum US punyamu sendiri. Masih beta, belum playtest sampai tamat.
-- Backup save dulu sebelum pasang.
-- Isinya file mod saja, siapkan file game sendiri ya.
+> [!IMPORTANT]
+> **Yang perlu disiapkan**
+>
+> - 📌 Wajib ROM Platinum US punyamu sendiri. Masih beta, belum playtest sampai tamat.
+> - 💾 Backup save dulu sebelum pasang.
+> - 🎮 Isinya file mod saja, siapkan file game sendiri ya.
 
 ## Isinya
 
