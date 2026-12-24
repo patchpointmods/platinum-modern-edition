@@ -53,7 +53,7 @@ Screenshot:
 
 - Mod gratis, yang beli berarti ketipu.
 - Pakai copy game sendiri, tanpa ROM.
-- Boleh modif buat dipakai sendiri.
+- Boleh modif, asal cantumkan credit Patchpoint.
 - Fan-made, nggak terafiliasi sama publisher atau developer aslinya.
 
 </details>
